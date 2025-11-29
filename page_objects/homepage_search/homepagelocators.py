@@ -1,8 +1,13 @@
 from selenium.webdriver.common.by import By
 
 class HomePageLocators:
-    SEARCH_INPUT = (By.XPATH, '/html/body/div[2]/section[1]/div[1]/div/div/div/div[1]/input')
-    FIND_RESTAURANT_BUTTON = (By.XPATH,'/html/body/div[2]/section[1]/div[1]/div/div/div/div[2]/button/span')
+    # SEARCH_INPUT = (By.XPATH, '/html/body/div[2]/section[1]/div[1]/div/div/div/div[1]/input')
+    SEARCH_INPUT = (By.XPATH, "//div/input[@type='search']") #shorten xpaths into this so that it's easier
+
+
+    # FIND_RESTAURANT_BUTTON = (By.XPATH,'/html/body/div[2]/section[1]/div[1]/div/div/div/div[2]/button/span')
+    FIND_RESTAURANT_BUTTON = (By.XPATH,"//div//span[text()='Find Restaurants']")
+
     FILTER_DROPDOWN = (By.XPATH, '/html/body/div[2]/section[2]/div/div[1]/div/div/div[3]/div/div[2]/div/select')
     DISTANCE_OPTION = (By.XPATH, '/html/body/div[2]/section[2]/div/div[1]/div/div/div[3]/div/div[2]/div/select/option[1]')
     NARAYAN_DAI_KO_MOMO = (By.XPATH, '/html/body/div[2]/section[2]/div/div[2]/div[2]/div[1]/div[1]/div[1]/a/figure/img')
