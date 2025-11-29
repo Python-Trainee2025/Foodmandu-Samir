@@ -34,7 +34,8 @@ class HomePageProps(HomePageLocators):
     def view_basket(self):
 
         wait = WebDriverWait(self.driver, 10)
-        button = wait.until(EC.element_to_be_clickable((By.XPATH, '/html/body/div[3]/section[3]/div[2]/div[1]/div/div[5]/div[2]/span[2]')))
+        button = wait.until(EC.element_to_be_clickable((By.XPATH, "//div[contains(@class,'cart__restaurant-name')]//span[text()=' View Basket']"))) #use xpaths like this instead of absolute
+        # button = wait.until(EC.element_to_be_clickable((By.XPATH, '/html/body/div[3]/section[3]/div[2]/div[1]/div/div[5]/div[2]/span[2]')))
         return button
         # return self.driver.find_element(*HomePageLocators.VIEW_BAG)
 

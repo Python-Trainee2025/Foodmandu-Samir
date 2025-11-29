@@ -1,0 +1,8 @@
+add more logs
+updated the report to have clear logs displayed
+possible test cases:
+    the current one with the login->homepage->search item->add to cart-> display cart items
+    valid+invalid login
+    restaurant /item search without login-> add to cart-> checkout should ask for login
+    homepage-> different search should show relevent results
+

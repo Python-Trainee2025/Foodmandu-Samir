@@ -1,3 +1,4 @@
+import logging
 import time
 
 from selenium.webdriver.common.by import By
@@ -11,13 +12,24 @@ class Homepage(HomePageProps):
     def __init__(self, driver):
         self.driver = driver
 
-    def login_sendkeys(self):
+
+    def item_verification(self):
+        '''
+        add logging to the different steps
+        '''
         self.search_bar.send_keys("Momo")
+        logging.info('looking for item momo')
         self.find_restaurant.click()
+        logging.info('restaurant found')
+        time.sleep(5)
         # self.filter_dropdown.click()
         self.narayan_dai_ko_momo.click()
+        time.sleep(5)
+        logging.info('narayan dai ko momo found')
         self.chicken_steam_momo.click()
+        logging.info('chicken steam momo found')
         self.chicken_steam_momo_increment.click()
+
         self.chicken_steam_momo_add_to_bag.click()
         wait = WebDriverWait(self.driver, 10)
         # button = wait.until(EC.element_to_be_clickable((By.CSS_SELECTOR, "button.submit"))

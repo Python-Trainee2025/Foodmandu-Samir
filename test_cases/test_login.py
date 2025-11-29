@@ -12,14 +12,17 @@ class TestLoginPom(BaseTest):
         login = LoginPage(self.driver)
 
         self.open_url("https://www.foodmandu.com/")
+        logging.info("page opened")
+        #add logs similar to this after each main step so that it's easier to debug at which step it failed and the reports are also clear
+
         time.sleep(5)
 
         # login
         login.login(username='finalprojectsamir@gmail.com', password=1234567890)
-        time.sleep(15)
+        time.sleep(3)
 
         home = Homepage(self.driver)
 
-        home.login_sendkeys()
+        home.item_verification()
 
         time.sleep(10)

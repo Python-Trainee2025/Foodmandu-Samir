@@ -18,7 +18,8 @@ class BaseTest:
 
             "credentials_enable_service": False,
             "profile.password_manager_enabled": False,
-            "profile.password_manager_leak_detection_enabled": False
+            "profile.password_manager_leak_detection_enabled": False,
+            "profile.default_content_setting_values.geolocation": 1  # 1=allow, 2=block
 
 
         }
